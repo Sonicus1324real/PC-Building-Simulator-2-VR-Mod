@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PCBS2VRMod")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56d2cc384f64c7863060e08581f41d3a259759c6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+27ff6a15e2b1fff9231cded3efad5ff8c657f199")]
 [assembly: System.Reflection.AssemblyProductAttribute("PCBS2VRMod")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PCBS2VRMod")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
